@@ -1,0 +1,183 @@
+
+public class Main {
+    public static void main(String[] args) {
+        Turtle noo = new Turtle();
+
+        // Set background and drawing speed
+        Turtle.bgcolor("midnightblue");
+
+        // Draw the snow ground
+        noo.up();
+        noo.penColor("white");
+        noo.setPosition(-240, -215, 0);
+        noo.down();
+        noo.forward(480);
+        noo.up();
+
+        // Draw the tree trunk
+        noo.penColor("saddlebrown");
+        noo.setPosition(-20, -185, 0);
+        noo.down();
+
+        for (int i = 0; i < 2; i++) {
+            noo.forward(40);
+            noo.left(90);
+            noo.forward(55);
+            noo.left(90);
+        }
+        noo.up();
+
+        // Draw the bottom layer of Christmas tree
+        noo.penColor("forestgreen");
+        noo.setPosition(-115, -135, 60);
+        noo.down();
+        for (int i = 0; i < 3; i++) {
+            noo.forward(230);
+            noo.right(120);
+        }
+        noo.up();
+
+        // Draw the middle layer
+        noo.setPosition(-85, -55, 60);
+        noo.down();
+        for (int i = 0; i < 3; i++) {
+            noo.forward(170);
+            noo.right(120);
+        }
+        noo.up();
+
+        // Draw the top layer
+        noo.setPosition(-55, 20, 60);
+        noo.down();
+        for (int i = 0; i < 3; i++) {
+            noo.forward(110);
+            noo.right(120);
+        }
+        noo.up();
+
+        // Draw the star on top of the tree
+        noo.penColor("gold");
+        noo.setPosition(-10, 135, 0);
+        noo.down();
+
+        for (int i = 0; i < 5; i++) {
+            noo.forward(20);
+            noo.right(144);
+        }
+        noo.up();
+
+        // Add colorful Christmas ornaments
+        noo.setPosition(-65, -20);
+        noo.dot("red", 12);
+
+        noo.setPosition(45, -20);
+        noo.dot("yellow", 12);
+
+        noo.setPosition(-35, 45);
+        noo.dot("blue", 12);
+
+        noo.setPosition(30, 50);
+        noo.dot("red", 12);
+
+        noo.setPosition(-90, -85);
+        noo.dot("yellow", 12);
+
+        noo.setPosition(80, -85);
+        noo.dot("orange", 12);
+
+        noo.setPosition(0, -100);
+        noo.dot("cyan", 12);
+
+        noo.setPosition(-45, -100);
+        noo.dot("red", 12);
+
+        // Draw the first gift box
+        noo.penColor("red");
+        noo.setPosition(-175, -195, 0);
+        noo.down();
+
+        for (int i = 0; i < 2; i++) {
+            noo.forward(70);
+            noo.left(90);
+            noo.forward(55);
+            noo.left(90);
+        }
+        noo.up();
+
+        // Draw ribbon on the first gift
+        noo.penColor("gold");
+        noo.setPosition(-140, -195, 90);
+        noo.down();
+        noo.forward(55);
+        noo.up();
+
+        noo.setPosition(-175, -168, 0);
+        noo.down();
+        noo.forward(70);
+        noo.up();
+
+        // Draw the second gift box
+        noo.penColor("purple");
+        noo.setPosition(105, -195, 0);
+        noo.down();
+
+        for (int i = 0; i < 2; i++) {
+            noo.forward(75);
+            noo.left(90);
+            noo.forward(65);
+            noo.left(90);
+        }
+        noo.up();
+
+        // Draw ribbon on the second gift
+        noo.penColor("yellow");
+        noo.setPosition(142, -195, 90);
+        noo.down();
+        noo.forward(65);
+        noo.up();
+
+        noo.setPosition(105, -163, 0);
+        noo.down();
+        noo.forward(75);
+        noo.up();
+
+        // Draw the third gift box
+        noo.penColor("orange");
+        noo.setPosition(-45, -205, 0);
+        noo.down();
+
+        for (int i = 0; i < 2; i++) {
+            noo.forward(90);
+            noo.left(90);
+            noo.forward(45);
+            noo.left(90);
+        }
+        noo.up();
+
+        // Draw ribbon on the third gift
+        noo.penColor("red");
+        noo.setPosition(0, -205, 90);
+        noo.down();
+        noo.forward(45);
+        noo.up();
+
+        noo.setPosition(-45, -183, 0);
+        noo.down();
+        noo.forward(90);
+        noo.up();
+
+        // Draw falling snow
+        int[] snowX = {-210, -170, -120, -70, 40, 100, 160, 210,
+                -190, -130, -30, 70, 140, 190, 0, 220};
+
+        int[] snowY = {180, 120, 200, 150, 190, 130, 210, 160,
+                40, 80, 100, 70, 45, 90, 210, 20};
+
+        noo.penColor("white");
+
+        for (int i = 0; i < snowX.length; i++) {
+            noo.setPosition(snowX[i], snowY[i]);
+            noo.dot("white", 5);
+        }
+    }
+}
